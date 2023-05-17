@@ -1,7 +1,7 @@
 인풋 데이터
 
 {
-symbol : “ETC_USDT_1m”
+"symbol" : “ETC_USDT_1m”
 }
 
 아웃풋 출력 예시
@@ -17,11 +17,11 @@ symbol : “ETC_USDT_1m”
 
 아웃풋 데이터
 {
-time : “2023-05-16 10:13:00”,
-price : 27098.63,
-amount : 0.02,
-average_price : 27083.454999999998,
-ROE : 0.06,
-pred : 1,
-yeild : 0
+"time" : “2023-05-16 10:13:00”,
+"price" : "27098.63",
+"amount" : "0.02",
+"average_price" : "27083.454999999998",
+"ROE" : "0.06",
+"pred" : "1",
+"yeild" : "0"
 }
